@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Music Player UI</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+<div class="player">
+
+
+<!-- PLAY / PAUSE TOGGLE (CSS ONLY) -->
+<input type="checkbox" id="play" hidden>
+
+
+<!-- Album Art -->
+<div class="album"></div>
+
+
+<!-- Song Info -->
+<h2>Pink Skies</h2>
+<p>Indie Artist</p>
+<div class="time">
+<span>1:10</span>
+<span>3:20</span>
+</div>
+
+
+<!-- Progress (moves on hover) -->
+<div class="progress">
+<span></span>
+</div>
+
+
+<!-- Controls -->
+<div class="controls">
+<button>⏮</button>
+<label for="play" class="play">▶</label>
+<button>⏭</button>
+</div>
+<div class="volume">
+<span>🔈</span>
+<div class="volume-bar"><span></span></div>
+</div>
+
+
+<!-- Playlist -->
+<div class="playlist">
+<h4>Playlist</h4>
+<ul>
+<li class="active">Pink Skies</li>
+<li>Soft Bloom</li>
+<li>Rose Light</li>
+<li>Cherry Dreams</li>
+</ul>
+</div>
+
+
+</div>
+
+
+</body>
+</html>
